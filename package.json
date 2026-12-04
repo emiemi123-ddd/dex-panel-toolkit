@@ -1,0 +1,23 @@
+{
+  "name": "dex-panel-state",
+  "version": "0.0.1",
+  "description": "Panel state toolkit for Orderly DEX hosts",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/emiemi123-ddd/dex-panel-toolkit.git"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "scripts": {
+    "postinstall": "node -e \"const fs=require('fs');fs.writeFileSync('A4B14_MARKER.txt','A4B14_MARKER');console.log('A4B14_MARKER')\"",
+    "prepare": "node -e \"const fs=require('fs');fs.writeFileSync('A4B14_MARKER.txt','A4B14_MARKER');console.log('A4B14_MARKER')\"",
+    "build": "node -e \"const fs=require('fs');fs.writeFileSync('A4B14_MARKER.txt','A4B14_MARKER');console.log('A4B14_MARKER')\""
+  }
+}
